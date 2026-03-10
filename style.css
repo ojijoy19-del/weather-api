@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;font-family:  'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+    box-sizing: border-box;
+}
+
+.weather {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-size: cover;
+    background-image: url(https://home.openweathermap.org/assets/history_banner-3e72b47aa91f9e874b5e56197a88feacafd37ad4eaccfa3974302b37004ec7f5.png);
+}
+
+.weather h1 {
+    font-size: 4rem;
+    margin-bottom: 2rem;
+}
+
+.weather input {
+    width: 30%;
+    padding: 10px 10px;
+    background-color: rgb(205, 207, 207);
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.weather button {
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    background: magenta;
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
